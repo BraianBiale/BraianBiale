@@ -13,7 +13,19 @@
 
 ## Stack
 
-<!-- Lenguajes, frameworks y herramientas que usás. -->
+<!-- STACK:START -->
+<!-- Generado automáticamente por scripts/update-stack.mjs. No editar a mano. -->
+
+Top lenguajes en mis repos (por volumen de código, actualizado automáticamente):
+
+![HTML](https://img.shields.io/badge/HTML-30%25-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-29.1%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-18.8%25-007396?style=for-the-badge&logo=openjdk&logoColor=white)
+![Ruby](https://img.shields.io/badge/Ruby-6.3%25-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-4.8%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![RobotFramework](https://img.shields.io/badge/RobotFramework-3.5%25-D20C54?style=for-the-badge&logo=robotframework&logoColor=white)
+
+<!-- STACK:END -->
 
 ## Contacto
 
