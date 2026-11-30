@@ -7,9 +7,50 @@
 
 <!-- Biografía corta: en qué trabajás, qué te interesa, etc. -->
 
-## Proyectos
+## En foco
 
-<!-- Proyectos destacados, con link y una línea de descripción cada uno. -->
+<!-- FOCUS:START -->
+<!-- Generado automáticamente por scripts/update-stack.mjs. No editar a mano. -->
+
+_Los repos privados se muestran ocultos._
+
+- 🔒 privado · TypeScript · hace 1 d
+- 🔒 privado · TypeScript · hace 3 meses
+- 🔒 privado · Ruby · hace 1 año
+- 🔒 privado · Ruby · hace 1 año
+
+<!-- FOCUS:END -->
+
+## Progreso
+
+<!-- METRICS:START -->
+<!-- Generado automáticamente por scripts/update-stack.mjs. No editar a mano. -->
+
+- **Repos propios:** 20 (sin forks)
+- **Lenguajes distintos:** 12
+- **Última actividad:** hace 1 d en 🔒 privado
+
+<!-- METRICS:END -->
+
+## Estado de proyectos
+
+<!-- STATUS:START -->
+<!-- Generado automáticamente por scripts/update-stack.mjs. No editar a mano. -->
+
+_Mostrando 10 de 20 repositorios._
+
+- 🟢 🔒 privado · TypeScript · hace 1 d
+- 🟡 🔒 privado · TypeScript · hace 3 meses
+- ⚪ 🔒 privado · Ruby · hace 1 año
+- ⚪ 🔒 privado · Ruby · hace 1 año
+- ⚪ **docker-jenkins-test** · Dockerfile · hace 2 años
+- ⚪ **testcafe-training** · JavaScript · hace 2 años
+- ⚪ **selenium-robot-training** · HTML · hace 2 años
+- ⚪ **reactgitpage** · JavaScript · hace 2 años
+- ⚪ 🔒 privado · JavaScript · hace 5 años
+- ⚪ **courseraHTMLCSSJS** · HTML · hace 5 años
+
+<!-- STATUS:END -->
 
 ## Stack
 
@@ -26,7 +67,3 @@ Top lenguajes en mis repos (por volumen de código, actualizado automáticamente
 ![RobotFramework](https://img.shields.io/badge/RobotFramework-3.4%25-D20C54?style=for-the-badge&logo=robotframework&logoColor=white)
 
 <!-- STACK:END -->
-
-## Contacto
-
-<!-- Email, LinkedIn, sitio web u otros links. -->

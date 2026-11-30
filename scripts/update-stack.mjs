@@ -1,6 +1,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 
 const README = new URL("../README.md", import.meta.url);
+const AUTO = "<!-- Generado automáticamente por scripts/update-stack.mjs. No editar a mano. -->";
 
 const BADGES = {
   java: { color: "007396", logo: "openjdk", logoColor: "white" },
@@ -123,7 +124,7 @@ function badge({ language, percent }) {
 function buildBlock(ranked) {
   return [
     "<!-- STACK:START -->",
-    "<!-- Generado automáticamente por scripts/update-stack.mjs. No editar a mano. -->",
+    AUTO,
     "",
     "Top lenguajes en mis repos (por volumen de código, actualizado automáticamente):",
     "",
@@ -131,6 +132,99 @@ function buildBlock(ranked) {
     "",
     "<!-- STACK:END -->",
   ].join("\n");
+}
+
+function relativeTime(iso) {
+  const seconds = Math.max(0, (Date.now() - new Date(iso).getTime()) / 1000);
+  if (seconds < 60) return "hace instantes";
+  const minutes = Math.floor(seconds / 60);
+  if (minutes < 60) return `hace ${minutes} min`;
+  const hours = Math.floor(minutes / 60);
+  if (hours < 24) return `hace ${hours} h`;
+  const days = Math.floor(hours / 24);
+  if (days < 30) return `hace ${days} d`;
+  const months = Math.floor(days / 30);
+  if (months < 12) return `hace ${months} mes${months === 1 ? "" : "es"}`;
+  const years = Math.floor(days / 365);
+  return `hace ${years} año${years === 1 ? "" : "s"}`;
+}
+
+function statusOf(repo) {
+  const topics = repo.topics ?? [];
+  if (topics.includes("status-active")) return { icon: "🟢", rank: 0 };
+  if (topics.includes("status-paused")) return { icon: "🟡", rank: 1 };
+  if (topics.includes("status-done")) return { icon: "✅", rank: 2 };
+
+  const days = (Date.now() - new Date(repo.pushed_at).getTime()) / 86_400_000;
+  if (days < 30) return { icon: "🟢", rank: 0 };
+  if (days < 180) return { icon: "🟡", rank: 1 };
+  return { icon: "⚪", rank: 3 };
+}
+
+function displayName(repo) {
+  return repo.private ? "🔒 privado" : `**${repo.name}**`;
+}
+
+function buildFocus(repos) {
+  const lines = repos.slice(0, 4).map(
+    (repo) => `- ${displayName(repo)} · ${repo.language ?? "sin lenguaje"} · ${relativeTime(repo.pushed_at)}`,
+  );
+
+  return [
+    "<!-- FOCUS:START -->",
+    AUTO,
+    "",
+    "_Los repos privados se muestran ocultos._",
+    "",
+    ...lines,
+    "",
+    "<!-- FOCUS:END -->",
+  ].join("\n");
+}
+
+function buildMetrics(repos, stats, lastActivity) {
+  return [
+    "<!-- METRICS:START -->",
+    AUTO,
+    "",
+    `- **Repos propios:** ${repos.length} (sin forks)`,
+    `- **Lenguajes distintos:** ${stats.size}`,
+    `- **Última actividad:** ${relativeTime(lastActivity.pushed_at)} en ${displayName(lastActivity)}`,
+    "",
+    "<!-- METRICS:END -->",
+  ].join("\n");
+}
+
+function buildStatus(repos) {
+  const sorted = [...repos].sort(
+    (a, b) => statusOf(a).rank - statusOf(b).rank || new Date(b.pushed_at) - new Date(a.pushed_at),
+  );
+
+  const shown = sorted.slice(0, 10);
+  const lines = shown.map((repo) => {
+    const status = statusOf(repo);
+    return `- ${status.icon} ${displayName(repo)} · ${repo.language ?? "sin lenguaje"} · ${relativeTime(repo.pushed_at)}`;
+  });
+
+  const note = sorted.length > shown.length ? `_Mostrando ${shown.length} de ${sorted.length} repositorios._` : null;
+
+  return [
+    "<!-- STATUS:START -->",
+    AUTO,
+    "",
+    ...(note ? [note, ""] : []),
+    ...lines,
+    "",
+    "<!-- STATUS:END -->",
+  ].join("\n");
+}
+
+function replaceBlock(readme, name, block) {
+  const regex = new RegExp(`<!-- ${name}:START -->[\\s\\S]*?<!-- ${name}:END -->`);
+  if (!regex.test(readme)) {
+    throw new Error(`No encontré los marcadores ${name}:START / ${name}:END en README.md`);
+  }
+  return readme.replace(regex, block);
 }
 
 async function main() {
@@ -160,22 +254,35 @@ async function main() {
 
   if (ranked.length === 0) throw new Error("No se encontraron lenguajes para mostrar");
 
-  const readme = await readFile(README, "utf8");
-  const markers = /<!-- STACK:START -->[\s\S]*?<!-- STACK:END -->/;
+  const visibleRepos = repos
+    .filter((repo) => repo.full_name !== "BraianBiale/BraianBiale")
+    .sort((a, b) => new Date(b.pushed_at) - new Date(a.pushed_at));
 
-  if (!markers.test(readme)) {
-    throw new Error("No encontré los marcadores STACK:START / STACK:END en README.md");
+  if (visibleRepos.length === 0) throw new Error("No se encontraron repositorios para mostrar");
+
+  const blocks = [
+    ["FOCUS", buildFocus(visibleRepos)],
+    ["METRICS", buildMetrics(visibleRepos, stats, visibleRepos[0])],
+    ["STATUS", buildStatus(visibleRepos)],
+    ["STACK", buildBlock(ranked)],
+  ];
+
+  const original = await readFile(README, "utf8");
+  let updated = original;
+
+  for (const [name, block] of blocks) {
+    updated = replaceBlock(updated, name, block);
   }
 
-  const updated = readme.replace(markers, buildBlock(ranked));
-  if (updated === readme) {
-    console.log(`Sin cambios. Repos analizados: ${repos.length}`);
+  if (updated === original) {
+    console.log(`Sin cambios. Repos analizados: ${visibleRepos.length}`);
     return;
   }
 
   await writeFile(README, updated, "utf8");
-  console.log(`Actualizado. Repos analizados: ${repos.length}`);
-  console.log(ranked.map((item) => `${item.language} ${share(item.percent)}%`).join(" | "));
+  console.log(`Actualizado. Repos analizados: ${visibleRepos.length}`);
+  console.log(`Stack: ${ranked.map((item) => `${item.language} ${share(item.percent)}%`).join(" | ")}`);
+  console.log(`En foco: ${visibleRepos.slice(0, 4).map((repo) => displayName(repo)).join(" | ")}`);
 }
 
 try {
