@@ -326,6 +326,7 @@ async function main() {
       language,
       bytes: value.bytes,
       repos: value.repos,
+      firstYear: value.firstYear,
       percent: totalBytes > 0 ? (value.bytes / totalBytes) * 100 : (value.repos / totalRepos) * 100,
     }))
     .sort((a, b) => b.bytes - a.bytes || b.repos - a.repos || a.language.localeCompare(b.language))
