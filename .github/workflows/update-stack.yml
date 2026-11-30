@@ -19,7 +19,7 @@ jobs:
         with:
           node-version: 22
 
-      - name: Actualizar sección Stack
+      - name: Actualizar secciones dinámicas
         env:
           GH_PAT: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
           TOP_N: "6"
