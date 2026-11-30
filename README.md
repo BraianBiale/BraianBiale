@@ -57,13 +57,26 @@ _Mostrando 10 de 20 repositorios._
 <!-- STACK:START -->
 <!-- Generado automáticamente por scripts/update-stack.mjs. No editar a mano. -->
 
-Top lenguajes en mis repos (por volumen de código, actualizado automáticamente):
+![Stack](./assets/stack.svg)
 
-![HTML](https://img.shields.io/badge/HTML-29.8%25-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-28.9%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-18.7%25-007396?style=for-the-badge&logo=openjdk&logoColor=white)
-![Ruby](https://img.shields.io/badge/Ruby-6.2%25-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-5.5%25-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![RobotFramework](https://img.shields.io/badge/RobotFramework-3.4%25-D20C54?style=for-the-badge&logo=robotframework&logoColor=white)
+<details>
+<summary>Ver los 12 lenguajes</summary>
+
+| Lenguaje | Repos | Uso | Desde |
+|---|---:|---|---:|
+| **HTML** | 10 | ██████████ 29.8% | 2020 |
+| **TypeScript** | 4 | ██████████ 28.9% | 2020 |
+| **Java** | 4 | ██████░░░░ 18.7% | 2019 |
+| **Ruby** | 2 | ██░░░░░░░░ 6.2% | 2025 |
+| **JavaScript** | 9 | ██░░░░░░░░ 5.5% | 2020 |
+| **RobotFramework** | 1 | █░░░░░░░░░ 3.4% | 2024 |
+| **Scala** | 1 | █░░░░░░░░░ 3.1% | 2020 |
+| **CSS** | 9 | █░░░░░░░░░ 2.5% | 2020 |
+| **Python** | 1 | █░░░░░░░░░ 0.7% | 2024 |
+| **Dockerfile** | 3 | █░░░░░░░░░ 0.7% | 2024 |
+| **SCSS** | 1 | █░░░░░░░░░ 0.4% | 2021 |
+| **Shell** | 2 | █░░░░░░░░░ 0.1% | 2025 |
+
+</details>
 
 <!-- STACK:END -->
