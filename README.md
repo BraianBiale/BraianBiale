@@ -14,8 +14,8 @@
 
 _Los repos privados se muestran ocultos._
 
-- 🔒 privado · HTML · hace 5 d
-- 🔒 privado · TypeScript · hace 6 d
+- 🔒 privado · HTML · hace 6 d
+- 🔒 privado · TypeScript · hace 7 d
 - 🔒 privado · TypeScript · hace 3 meses
 - 🔒 privado · Ruby · hace 1 año
 
@@ -28,7 +28,7 @@ _Los repos privados se muestran ocultos._
 
 - **Repos propios:** 21 (sin forks)
 - **Lenguajes distintos:** 12
-- **Última actividad:** hace 5 d en 🔒 privado
+- **Última actividad:** hace 6 d en 🔒 privado
 
 <!-- METRICS:END -->
 
@@ -39,8 +39,8 @@ _Los repos privados se muestran ocultos._
 
 _Mostrando 10 de 21 repositorios._
 
-- 🟢 🔒 privado · HTML · hace 5 d
-- 🟢 🔒 privado · TypeScript · hace 6 d
+- 🟢 🔒 privado · HTML · hace 6 d
+- 🟢 🔒 privado · TypeScript · hace 7 d
 - 🟡 🔒 privado · TypeScript · hace 3 meses
 - ⚪ 🔒 privado · Ruby · hace 1 año
 - ⚪ 🔒 privado · Ruby · hace 1 año
