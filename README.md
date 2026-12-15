@@ -14,8 +14,8 @@
 
 _Los repos privados se muestran ocultos._
 
-- 🔒 privado · HTML · hace 14 d
-- 🔒 privado · TypeScript · hace 15 d
+- 🔒 privado · HTML · hace 1 d
+- 🔒 privado · TypeScript · hace 16 d
 - 🔒 privado · TypeScript · hace 3 meses
 - 🔒 privado · Ruby · hace 1 año
 
@@ -28,7 +28,7 @@ _Los repos privados se muestran ocultos._
 
 - **Repos propios:** 21 (sin forks)
 - **Lenguajes distintos:** 12
-- **Última actividad:** hace 14 d en 🔒 privado
+- **Última actividad:** hace 1 d en 🔒 privado
 
 <!-- METRICS:END -->
 
@@ -39,8 +39,8 @@ _Los repos privados se muestran ocultos._
 
 _Mostrando 10 de 21 repositorios._
 
-- 🟢 🔒 privado · HTML · hace 14 d
-- 🟢 🔒 privado · TypeScript · hace 15 d
+- 🟢 🔒 privado · HTML · hace 1 d
+- 🟢 🔒 privado · TypeScript · hace 16 d
 - 🟡 🔒 privado · TypeScript · hace 3 meses
 - ⚪ 🔒 privado · Ruby · hace 1 año
 - ⚪ 🔒 privado · Ruby · hace 1 año
@@ -64,10 +64,10 @@ _Mostrando 10 de 21 repositorios._
 
 | Lenguaje | Repos | Uso | Desde |
 |---|---:|---|---:|
-| **HTML** | 11 | ██████████ 42.7% | 2020 |
-| **TypeScript** | 4 | ████░░░░░░ 19.1% | 2020 |
-| **JavaScript** | 10 | ███░░░░░░░ 14.5% | 2020 |
-| **Java** | 4 | ███░░░░░░░ 12.4% | 2019 |
+| **HTML** | 11 | ██████████ 43.2% | 2020 |
+| **TypeScript** | 4 | ████░░░░░░ 18.9% | 2020 |
+| **JavaScript** | 10 | ███░░░░░░░ 14.4% | 2020 |
+| **Java** | 4 | ███░░░░░░░ 12.3% | 2019 |
 | **Ruby** | 2 | █░░░░░░░░░ 4.1% | 2025 |
 | **RobotFramework** | 1 | █░░░░░░░░░ 2.3% | 2024 |
 | **Scala** | 1 | █░░░░░░░░░ 2.0% | 2020 |
