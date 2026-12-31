@@ -14,10 +14,10 @@
 
 _Los repos privados se muestran ocultos._
 
-- 🔒 privado · HTML · hace 12 h
+- 🔒 privado · TypeScript · hace 5 h
+- 🔒 privado · HTML · hace 1 d
 - 🔒 privado · TypeScript · hace 1 mes
 - 🔒 privado · TypeScript · hace 4 meses
-- 🔒 privado · Ruby · hace 1 año
 
 <!-- FOCUS:END -->
 
@@ -26,9 +26,9 @@ _Los repos privados se muestran ocultos._
 <!-- METRICS:START -->
 <!-- Generado automáticamente por scripts/update-stack.mjs. No editar a mano. -->
 
-- **Repos propios:** 21 (sin forks)
-- **Lenguajes distintos:** 12
-- **Última actividad:** hace 12 h en 🔒 privado
+- **Repos propios:** 22 (sin forks)
+- **Lenguajes distintos:** 13
+- **Última actividad:** hace 5 h en 🔒 privado
 
 <!-- METRICS:END -->
 
@@ -37,9 +37,10 @@ _Los repos privados se muestran ocultos._
 <!-- STATUS:START -->
 <!-- Generado automáticamente por scripts/update-stack.mjs. No editar a mano. -->
 
-_Mostrando 10 de 21 repositorios._
+_Mostrando 10 de 22 repositorios._
 
-- 🟢 🔒 privado · HTML · hace 12 h
+- 🟢 🔒 privado · TypeScript · hace 5 h
+- 🟢 🔒 privado · HTML · hace 1 d
 - 🟡 🔒 privado · TypeScript · hace 1 mes
 - 🟡 🔒 privado · TypeScript · hace 4 meses
 - ⚪ 🔒 privado · Ruby · hace 1 año
@@ -48,7 +49,6 @@ _Mostrando 10 de 21 repositorios._
 - ⚪ **testcafe-training** · JavaScript · hace 2 años
 - ⚪ **selenium-robot-training** · HTML · hace 2 años
 - ⚪ **reactgitpage** · JavaScript · hace 2 años
-- ⚪ 🔒 privado · JavaScript · hace 5 años
 
 <!-- STATUS:END -->
 
@@ -60,21 +60,22 @@ _Mostrando 10 de 21 repositorios._
 ![Stack](./assets/stack.svg)
 
 <details>
-<summary>Ver los 12 lenguajes</summary>
+<summary>Ver los 13 lenguajes</summary>
 
 | Lenguaje | Repos | Uso | Desde |
 |---|---:|---|---:|
-| **HTML** | 11 | ██████████ 44.3% | 2020 |
-| **TypeScript** | 4 | ████░░░░░░ 18.3% | 2020 |
-| **JavaScript** | 10 | ███░░░░░░░ 14.8% | 2020 |
-| **Java** | 4 | ███░░░░░░░ 11.8% | 2019 |
-| **Ruby** | 2 | █░░░░░░░░░ 3.9% | 2025 |
-| **RobotFramework** | 1 | █░░░░░░░░░ 2.2% | 2024 |
-| **Scala** | 1 | █░░░░░░░░░ 1.9% | 2020 |
-| **CSS** | 9 | █░░░░░░░░░ 1.6% | 2020 |
-| **Python** | 1 | █░░░░░░░░░ 0.5% | 2024 |
+| **HTML** | 12 | ██████████ 40.1% | 2020 |
+| **TypeScript** | 5 | ██████░░░░ 25.0% | 2020 |
+| **JavaScript** | 11 | ███░░░░░░░ 13.6% | 2020 |
+| **Java** | 4 | ███░░░░░░░ 10.6% | 2019 |
+| **Ruby** | 2 | █░░░░░░░░░ 3.5% | 2025 |
+| **CSS** | 10 | █░░░░░░░░░ 2.1% | 2020 |
+| **RobotFramework** | 1 | █░░░░░░░░░ 2.0% | 2024 |
+| **Scala** | 1 | █░░░░░░░░░ 1.7% | 2020 |
+| **Python** | 2 | █░░░░░░░░░ 0.6% | 2024 |
 | **Dockerfile** | 3 | █░░░░░░░░░ 0.4% | 2024 |
 | **SCSS** | 1 | █░░░░░░░░░ 0.2% | 2021 |
+| **Batchfile** | 1 | █░░░░░░░░░ 0.1% | 2026 |
 | **Shell** | 2 | █░░░░░░░░░ 0.1% | 2025 |
 
 </details>
